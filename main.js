@@ -20,6 +20,9 @@ console.log(keys);
 function countProps(obj) {
     return Object.keys(obj).length;
 }
+
+console.log(countProps(user));
+
 // ==============================================
 
 const users = {
